@@ -12,3 +12,7 @@
     + RabbitMQ
     + Kafka，https://kafka.apache.org/
     + https://github.com/alibaba/RocketMQ
++ 6、负载均衡
+    + http://www.linuxvirtualserver.org/
+    + https://github.com/alibaba/LVS
+    + Nginx，https://www.nginx.com/resources/wiki/，http://tengine.taobao.org/book/index.html
